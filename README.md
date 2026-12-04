@@ -73,6 +73,7 @@ Developers expect a product's community to be where they already work: in chat, 
 - [Open Collective](https://opencollective.com) - Fundraising and transparent spending for community groups and open source projects.
 - [Hacktoberfest](https://hacktoberfest.com) - Yearly October event that brings new contributors to open source projects.
 - [Google Summer of Code](https://summerofcode.withgoogle.com) - Program pairing new contributors with open source organizations for paid summer projects.
+- [Buy Me a Tokens](https://buymeatokens.com) - Open source platform for funding developer projects directly, with GitHub README badges, supporter walls and financial support expressed in AI token units rather than API credits.
 
 ## Community health and analytics
 
